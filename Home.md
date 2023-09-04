@@ -1,4 +1,4 @@
-Welcome to the Risk-Management-Analytics wiki!
+Welcome to Risk Analytics wiki!
 
 ## Value-at-Risk (VaR)
 
