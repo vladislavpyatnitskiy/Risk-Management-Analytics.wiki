@@ -2,9 +2,9 @@ Welcome to Risk Analytics wiki!
 
 ## Value-at-Risk (VaR)
 
-* My R script:
-
 ### Historical Method
+
+* My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/historical%20value-at-risk%20calculation.R
 
 ### Variance-Covariance Method
 
