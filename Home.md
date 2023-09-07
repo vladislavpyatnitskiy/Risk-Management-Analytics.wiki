@@ -1,19 +1,19 @@
 Welcome to Risk Analytics wiki!
 
-## Value-at-Risk (VaR)
+## 1. Value-at-Risk (VaR)
 
-### Historical Method
+### 1.1 Historical Method
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/historical%20value-at-risk%20calculation.R
 
-### Variance-Covariance Method
+### 1.2 Variance-Covariance Method
 
-### Monte-Carlo Method
+### 1.3 Monte-Carlo Method
 
-## Expected Shortfall (Conditional VaR or CVaR)
+## 2. Expected Shortfall (Conditional VaR or CVaR)
 
-## Multi-Asset VaR (MVaR)
+## 3. Multi-Asset VaR (MVaR)
 
-## Monte-Carlo Simulation
+## 4. Monte-Carlo Simulation
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Monte%20Carlo%20Method.R
