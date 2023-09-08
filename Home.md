@@ -22,6 +22,10 @@ The most advanced method
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20via%20Monte%20Carlo.R
 
+### 1.4 Other
+
+* My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20table.R 
+
 ## 2. Expected Shortfall (Conditional VaR or CVaR)
 
 ## 3. Multi-Asset VaR (MVaR)
