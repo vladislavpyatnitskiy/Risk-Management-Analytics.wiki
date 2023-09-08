@@ -10,11 +10,15 @@ It is easy to calculate as it does not require any sufficient statistical or pro
 
 ### 1.2 Variance-Covariance Method
 
+Requires knowledge of basic statistic and properties of standard deviation and table of standard normal probabilities.
+
 The drawback of the following method is the inconsistence with the distribution as financial instruments mostly follow fat tails distributions rather than Normal one.
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20via%20Variance-Covariance%20Method.R
 
 ### 1.3 Monte-Carlo Method
+
+The most advanced method
 
 ## 2. Expected Shortfall (Conditional VaR or CVaR)
 
