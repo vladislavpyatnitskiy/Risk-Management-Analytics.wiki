@@ -20,6 +20,8 @@ The drawback of the following method is the inconsistence with the distribution 
 
 The most advanced method
 
+* My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20via%20Monte%20Carlo.R
+
 ## 2. Expected Shortfall (Conditional VaR or CVaR)
 
 ## 3. Multi-Asset VaR (MVaR)
