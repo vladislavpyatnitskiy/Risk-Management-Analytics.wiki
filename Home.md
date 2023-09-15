@@ -33,3 +33,7 @@ The most advanced method
 ## 4. Monte-Carlo Simulation
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Monte%20Carlo%20Method.R
+
+# References
+
+Hull, J.C. (2012) Risk Management and Financial Institutions. 3rd edn. John Wiley &amp;Sons. 
