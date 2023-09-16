@@ -26,7 +26,21 @@ The most advanced method
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20table.R 
 
-## 2. Expected Shortfall (Conditional VaR or CVaR)
+## 2. Expected Shortfall (Conditional VaR or CVaR or Average VaR)
+
+Shows how bad returns can be when numbers exceed VaR numbers. Basically, it is a mean of the worst tail observations (e.g. 5% or 1%).
+
+### 2.1 Historical Method
+
+* My R script: to be written 
+
+### 2.2 Variance-Covariance Method
+
+* My R script: to be written
+
+### 2.3 Monte-Carlo Method
+
+* My R script: to be written
 
 ## 3. Multi-Asset VaR (MVaR)
 
