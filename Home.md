@@ -10,6 +10,8 @@ It is easy to calculate as it does not require any sufficient statistical or pro
 
 ### 1.2 Variance-Covariance Method
 
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value%20at%20Risk%20plot.png?raw=true)
+
 Requires knowledge of basic statistic and properties of mean, standard deviation and table of standard normal probabilities.
 
 The drawback of the following method is the inconsistence with the distribution as financial instruments mostly follow fat tails distributions rather than Normal one.
