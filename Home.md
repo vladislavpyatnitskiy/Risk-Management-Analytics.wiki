@@ -8,7 +8,9 @@ Welcome to Risk Analytics wiki!
 
 It is easy to calculate as it does not require any sufficient statistical or programming knowledge.
 
-* My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/historical%20value-at-risk%20calculation.R
+* R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/historical%20value-at-risk%20calculation.R
+
+* R script for histogram: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Histogram/Histogram%20for%20VaR.R
 
 ### 1.2 Variance-Covariance Method
 
