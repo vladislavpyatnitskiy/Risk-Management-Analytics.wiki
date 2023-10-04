@@ -26,7 +26,7 @@ The drawback of the following method is the inconsistence with the distribution 
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Monte%20Carlo/Monte%20Plot.jpeg?raw=true)
 
-The most advanced method
+The most advanced method of three. Here is used Monte Carlo method where the worst value of modelled returns for selected quantile.
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20via%20Monte%20Carlo.R
 
@@ -36,11 +36,13 @@ The most advanced method
 
 ## 2. Expected Shortfall (Conditional VaR or CVaR or Average VaR)
 
-Shows how bad returns can be when numbers exceed VaR numbers. Basically, it is a mean of the worst tail observations (e.g. 5% or 1%).
+Shows how bad returns can be when numbers exceed VaR numbers. Basically, it is a mean of the worst tail observations (e.g. 5% or 1%). The script for VaR calculation may be used with a few additional code.
 
 ### 2.1 Historical Method
 
-* My R script: to be written 
+The mean of the 5% worst returns for the period.
+
+* My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Expected%20Shortfall%20(CVaR)/Historical%20CVaR.R
 
 ### 2.2 Variance-Covariance Method
 
@@ -48,7 +50,7 @@ Shows how bad returns can be when numbers exceed VaR numbers. Basically, it is a
 
 ### 2.3 Monte-Carlo Method
 
-* My R script: to be written
+* My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Expected%20Shortfall%20(CVaR)/CVaR%20via%20Monte.R
 
 ## 3. Multi-Asset VaR (MVaR)
 
