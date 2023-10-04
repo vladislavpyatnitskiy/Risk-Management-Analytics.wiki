@@ -4,6 +4,8 @@ Welcome to Risk Analytics wiki!
 
 ### 1.1 Historical Method
 
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Histogram/VaR%20on%20Histogram.jpeg?raw=true)
+
 It is easy to calculate as it does not require any sufficient statistical or programming knowledge.
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/historical%20value-at-risk%20calculation.R
