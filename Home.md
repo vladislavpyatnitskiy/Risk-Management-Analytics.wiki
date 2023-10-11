@@ -54,6 +54,10 @@ The mean of the 5% worst returns for the period.
 
 ## 3. Multi-Asset VaR (MVaR)
 
+VaR version is for portfolios which assumed to have several securities. It takes into account portfolio returns and weights
+
+* My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Multi-Asset%20VaR.R
+
 ## 4. Monte-Carlo Simulation
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Monte%20Carlo%20Method.R
