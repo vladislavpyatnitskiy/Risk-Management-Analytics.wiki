@@ -54,6 +54,8 @@ The mean of the 5% worst returns for the period.
 
 ### 2.4 Rachev Ratio
 
+My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Rachev%20Ratio.R
+
 ## 3. Multi-Asset VaR (MVaR)
 
 VaR version is for portfolios which assumed to have several securities. It takes into account portfolio returns and weights
