@@ -30,7 +30,7 @@ The most advanced method of three. Here is used Monte Carlo method where the wor
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20via%20Monte%20Carlo.R
 
-### Table with all 3 types of VaR
+### 1.4 Table with all 3 types of VaR
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20table.R 
 
