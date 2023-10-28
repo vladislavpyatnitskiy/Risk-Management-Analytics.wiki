@@ -30,9 +30,13 @@ The most advanced method of three. Here is used Monte Carlo method where the wor
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20via%20Monte%20Carlo.R
 
-### 1.4 Other
+### Table with all 3 types of VaR
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20table.R 
+
+### 1.5 VaR via Duration
+
+My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Value-at-Risk/VaR%20via%20Duration.R
 
 ## 2. Expected Shortfall (Conditional VaR or CVaR or Average VaR)
 
