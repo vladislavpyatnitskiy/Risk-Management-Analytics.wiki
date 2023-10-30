@@ -24,8 +24,6 @@ The drawback of the following method is the inconsistence with the distribution 
 
 ### 1.3 Monte-Carlo Method
 
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Monte%20Carlo/Monte%20Plot.jpeg?raw=true)
-
 The most advanced method of three. Here is used Monte Carlo method where the worst value of modelled returns for selected quantile.
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/VaR%20via%20Monte%20Carlo.R
@@ -67,6 +65,8 @@ VaR version is for portfolios which assumed to have several securities. It takes
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Multi-Asset%20VaR.R
 
 ## 4. Monte-Carlo Simulation
+
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Monte%20Carlo/Monte%20Plot.jpeg?raw=true)
 
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Monte%20Carlo%20Method.R
 
