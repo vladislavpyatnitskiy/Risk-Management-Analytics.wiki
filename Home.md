@@ -48,7 +48,7 @@ The mean of the 5% worst returns for the period.
 
 ### 2.2 Variance-Covariance Method
 
-* My R script: to be written
+* My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Expected%20Shortfall%20(CVaR)/CVaR%20via%20Variance-Covariance.R
 
 ### 2.3 Monte-Carlo Method
 
